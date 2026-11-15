@@ -79,6 +79,11 @@ jobs:
     if: github.ref == 'refs/heads/master'
     needs: [backend, frontend]
     runs-on: ubuntu-latest
+    # The push to ghcr.io is denied without this: the repository's default token permissions are read
+    # only, and GITHUB_TOKEN cannot create the package. The docker job is the one that needs it.
+    permissions:
+      contents: read
+      packages: write
     steps:
       - uses: actions/checkout@v4
 
