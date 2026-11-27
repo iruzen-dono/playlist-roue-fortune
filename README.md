@@ -323,3 +323,7 @@ netstat -ano | grep ":3001 .*LISTEN" | awk '{print $NF}' | xargs -I{} taskkill /
 | **Spotify Web Playback SDK** | Lecture audio navigateur |
 | **Tailscale Funnel** | Tunnel HTTPS permanent (gratuit) |
 | **Cloudflared** | Tunnel de secours (temporaire) |
+
+## 📄 Licence
+
+MIT — voir [LICENSE](LICENSE). Le code est réutilisable, y compris commercialement, à condition de conserver la mention de copyright. L'app utilise l'API Spotify, qui a ses propres conditions d'utilisation.
